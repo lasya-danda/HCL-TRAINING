@@ -5,7 +5,7 @@ import java.util.function.*;
 public class functionalinterface {
     public static void main(String[] args) {
      
-      String conname = "Likhita";
+      String conname = "Lasya";
       double price = 9000;
       int age = 20;
         
